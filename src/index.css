@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00278D;
+  --color-secondary: #2B7FFF;
+  --shadow-border: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+  --shadow-box: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  --shadow-lgBox: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  --font-funnel: "Funnel Display", sans-serif;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Funnel Display", sans-serif;
+}
+
+.custom-menu .ant-menu-item,
+.custom-menu .ant-menu-submenu-title {
+  color: white !important;
+}
+
+.ant-menu-dark .ant-menu-submenu-popup,
+.ant-menu-dark .ant-menu-sub {
+  background: #084198aa !important;
+}
+
+.fc .fc-button {
+  background-color: #00278D !important;
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  margin-left: 6px !important;
+}
+
+.fc .fc-button:hover {
+  background-color: #011e68 !important;
+}
+
+.upload-full .ant-upload,
+.upload-full .ant-upload-wrapper {
+  display: block;
+  width: 100%;
+}
+
+
