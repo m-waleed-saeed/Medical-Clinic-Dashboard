@@ -62,7 +62,7 @@ const InitialAssessment = ({ form, }) => {
                             </Select>
                         </Form.Item>
 
-                        <Form.Item label="Onset" name="onset"normalize={(value) => window.onlyNumber(value)}>
+                        <Form.Item label="Onset" name="onset" >
                             <Select placeholder="Onset">
                                 <Option value="Sudden">Sudden</Option>
                                 <Option value="Gradual">Gradual</Option>
